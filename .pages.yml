@@ -289,8 +289,11 @@ content:
         type: select
         options:
           values:
+          - author
           - coauthor
           - planning
+      - { name: edition_credit_role, type: string, hidden: true }
+      - { name: authorship_basis, type: text, hidden: true }
       - name: editions
         type: object
         list: true
