@@ -10,6 +10,7 @@ catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 machine_translation: true
 excerpt: "Category: اسطوره‌های سیستان"
+cover: /assets/images/covers/asatir-sistan-1.webp
 ---
 
 ## Bibliographic record

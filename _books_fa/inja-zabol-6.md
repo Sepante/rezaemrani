@@ -8,6 +8,7 @@ verification_note: Author states Here Is Zabol has seven volumes. Volume numbers
 volume: 6
 series_family: این جا زابل
 translation_url: /en/books/inja-zabol-6/
+cover: /assets/images/covers/inja-zabol-6.webp
 ---
 
 ## یادداشت کتاب‌شناختی

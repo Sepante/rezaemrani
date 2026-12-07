@@ -9,6 +9,7 @@ catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 machine_translation: true
 excerpt: "A revised edition of a work first issued by Lohe Zarrin, incorporated in the Sistan Series."
+cover: /assets/images/covers/vasf-rokhsareh-khorshid.webp
 ---
 
 ## Bibliographic record

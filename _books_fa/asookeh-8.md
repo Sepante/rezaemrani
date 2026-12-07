@@ -14,6 +14,7 @@ translation_url: /en/books/asookeh-8/
 isbn: 978-622-6773-30-0
 pages: 248
 excerpt: شاخه‌ی نثر و ادبیات داستانی در مجموعه‌ی ادبیات سیستان.
+cover: /assets/images/covers/asookeh-8.webp
 ---
 
 ## یادداشت کتاب‌شناختی

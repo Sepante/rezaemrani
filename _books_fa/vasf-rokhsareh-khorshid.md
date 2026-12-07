@@ -8,6 +8,7 @@ series_family: "سیستان‌پژوهی"
 catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 excerpt: "نسخه‌ای بازپرداخت‌شده از اثر منتشرشده در انتشارات لوح زرین، در مجموعه‌ی سیستان."
+cover: /assets/images/covers/vasf-rokhsareh-khorshid.webp
 ---
 
 ## یادداشت کتاب‌شناختی

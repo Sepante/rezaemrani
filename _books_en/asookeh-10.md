@@ -11,6 +11,7 @@ series_number: 28
 original_language: fa
 translation_url: /fa/books/asookeh-10/
 machine_translation: true
+cover: /assets/images/covers/asookeh-10.webp
 ---
 
 ## Bibliographic record

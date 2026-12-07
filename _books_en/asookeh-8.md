@@ -15,6 +15,7 @@ isbn: 978-622-6773-30-0
 pages: 248
 machine_translation: true
 excerpt: The prose and fiction branch of Sistan Literature.
+cover: /assets/images/covers/asookeh-8.webp
 ---
 
 ## Bibliographic record

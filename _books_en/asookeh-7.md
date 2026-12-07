@@ -10,6 +10,7 @@ catalog_status: needs_imprint_verification
 source_list: Persian Wikipedia works list; catalog records where noted
 machine_translation: true
 excerpt: The prose and fiction branch of Sistan Literature.
+cover: /assets/images/covers/asookeh-7.webp
 ---
 
 ## Bibliographic record

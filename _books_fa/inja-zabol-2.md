@@ -10,6 +10,7 @@ source_list: Persian Wikipedia works list; catalog records where noted
 excerpt: 'رده: سیستان‌پژوهی.'
 volume: 2
 translation_url: /en/books/inja-zabol-2/
+cover: /assets/images/covers/inja-zabol-2.webp
 ---
 
 ## یادداشت کتاب‌شناختی

@@ -9,6 +9,7 @@ series_family: 'ادبیات سیستان: آسوکه'
 catalog_status: needs_imprint_verification
 source_list: Persian Wikipedia works list; catalog records where noted
 excerpt: شاخه‌ی نثر و ادبیات داستانی در مجموعه‌ی ادبیات سیستان.
+cover: /assets/images/covers/asookeh-4.webp
 ---
 
 ## یادداشت کتاب‌شناختی

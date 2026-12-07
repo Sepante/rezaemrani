@@ -12,6 +12,7 @@ year: 2013
 original_language: fa
 translation_url: /fa/books/asookeh-11/
 machine_translation: true
+cover: /assets/images/covers/asookeh-11.webp
 ---
 
 ## Bibliographic record

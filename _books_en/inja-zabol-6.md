@@ -9,6 +9,7 @@ machine_translation: true
 volume: 6
 series_family: Here Is Zabol
 translation_url: /fa/books/inja-zabol-6/
+cover: /assets/images/covers/inja-zabol-6.webp
 ---
 
 ## Bibliographic record

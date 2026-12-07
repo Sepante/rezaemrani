@@ -11,6 +11,7 @@ machine_translation: true
 excerpt: 'Category: سیستان‌پژوهی'
 volume: 3
 translation_url: /fa/books/inja-zabol-3/
+cover: /assets/images/covers/inja-zabol-3.webp
 ---
 
 ## Bibliographic record

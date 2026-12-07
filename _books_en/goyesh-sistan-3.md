@@ -9,6 +9,7 @@ catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 machine_translation: true
 excerpt: "A descriptive study of the Sistan dialect."
+cover: /assets/images/covers/goyesh-sistan-3.webp
 ---
 
 ## Bibliographic record

@@ -13,6 +13,7 @@ verification_note: User supplies title, volume 6, Verb Group 4, Sistan Series 29
 translation_url: /fa/books/goyesh-sistan-6/
 original_language: fa
 machine_translation: true
+cover: /assets/images/covers/goyesh-sistan-6.webp
 ---
 
 ## Bibliographic record

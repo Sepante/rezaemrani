@@ -12,6 +12,7 @@ source_list: User-corrected bibliographic details, 2026-11-04
 verification_note: User supplies title, volume 6, Verb Group 4, Sistan Series 29, year 1403. Publisher spelling دزیافت normalized to دریافت in context of the existing series. No ISBN or pages supplied.
 translation_url: /en/books/goyesh-sistan-6/
 original_language: fa
+cover: /assets/images/covers/goyesh-sistan-6.webp
 ---
 
 ## یادداشت کتاب‌شناختی

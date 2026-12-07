@@ -11,6 +11,7 @@ series_number: 30
 year: 1392
 original_language: fa
 translation_url: /en/books/asookeh-11/
+cover: /assets/images/covers/asookeh-11.webp
 ---
 
 ## یادداشت کتاب‌شناختی

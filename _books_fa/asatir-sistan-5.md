@@ -9,6 +9,7 @@ series_family: "اسطوره‌های سیستان"
 catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 excerpt: "رده: اسطوره‌های سیستان."
+cover: /assets/images/covers/asatir-sistan-5.webp
 ---
 
 ## یادداشت کتاب‌شناختی

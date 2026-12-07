@@ -10,6 +10,7 @@ title: آسوکه (ادبیات داستانی)، بخش نثر، جلد ۱۰
 series_number: 28
 original_language: fa
 translation_url: /en/books/asookeh-10/
+cover: /assets/images/covers/asookeh-10.webp
 ---
 
 ## یادداشت کتاب‌شناختی

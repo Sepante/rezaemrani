@@ -8,6 +8,7 @@ series_family: "سیستان‌پژوهی"
 catalog_status: "needs_imprint_verification"
 source_list: "Persian Wikipedia works list; catalog records where noted"
 excerpt: "رده: سیستان‌پژوهی."
+cover: /assets/images/covers/sistan-yadegar.webp
 ---
 
 ## یادداشت کتاب‌شناختی
