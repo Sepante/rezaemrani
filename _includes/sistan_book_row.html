@@ -1,0 +1,16 @@
+{% assign book = include.item %}
+<a class="work-row{% if include.show_cover %} sistan-cover-row{% endif %}" href="{{ book.url | relative_url }}">
+  <span class="work-index">{% if page.lang == "fa" %}{% include persian_digits.html value=include.index %}{% else %}{{ include.index | prepend: '0' | slice: -2, 2 }}{% endif %}</span>
+  {% if include.show_cover %}
+    <span class="sistan-cover-slot" aria-hidden="true">
+      {% if book.cover %}
+        {% assign thumb_path = book.cover | replace_first: '/assets/images/covers/', '/assets/images/cover-thumbs/' %}
+        {% assign thumb = site.static_files | where: 'path', thumb_path | first %}
+        <img src="{{ thumb.path | default: book.cover | relative_url }}" alt="" width="68" height="96" loading="lazy" decoding="async">
+      {% endif %}
+    </span>
+  {% endif %}
+  <span class="work-title">{% if page.lang == "fa" %}{% include persian_digits.html value=book.title %}{% else %}{{ book.title }}{% endif %}</span>
+  <span class="work-meta">{{ book.publisher }}{% if book.year %}{% if page.lang == "fa" %}، {% include persian_digits.html value=book.year %}{% else %}, {{ book.year }}{% endif %}{% endif %}</span>
+  <span class="work-arrow" aria-hidden="true">↗</span>
+</a>
